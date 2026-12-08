@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      html.tpl-loading body {
+        opacity: 0;
+      }
+      body {
+        opacity: 1;
+        transition: opacity 0.3s ease;
+      }
+    </style>
+    <script>
+      document.documentElement.classList.add('tpl-loading');
+      window.__tplReveal = function () {
+        document.documentElement.classList.remove('tpl-loading');
+      };
+      setTimeout(function () {
+        window.__tplReveal && window.__tplReveal();
+      }, 3000);
+    </script>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:type" content="website" />
+    <title data-page-title>통영 황금바다펜션 - 예약안내</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" type="text/css" href="styles/theme.css" />
+    <link rel="stylesheet" type="text/css" href="styles/reset.css" />
+    <link rel="stylesheet" type="text/css" href="styles/style.css" />
+    <link rel="stylesheet" type="text/css" href="styles/popup.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="//cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"
+    />
+    <!-- Open Graph Meta Tags for Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="통영 황금바다펜션 - 예약안내" />
+  <meta property="og:description" content="펜션 바로 앞 해안산책로가 위치한 통영 황금바다 오션뷰 펜션입니다. 전객실오션뷰,야외수영장,족구장,조개체험,트램펄린등 다양한 체험이 가능합니다" />
+  <meta property="og:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2022/12/21/4KNJGzlAtyaB.jpg" />
+  <meta property="og:url" content="https://xn--jj0b55guvjdoflugutts9c1qh.com" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="통영 황금바다펜션 - 예약안내" />
+  <meta name="twitter:description" content="펜션 바로 앞 해안산책로가 위치한 통영 황금바다 오션뷰 펜션입니다. 전객실오션뷰,야외수영장,족구장,조개체험,트램펄린등 다양한 체험이 가능합니다" />
+  <meta name="twitter:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2022/12/21/4KNJGzlAtyaB.jpg" />
+  <meta name="naver-site-verification" content="c759169b4fdeee1a5e4db32f5bfb2e09f1a3f6d0" />
+  <meta name="google-site-verification" content="fsPYGKcdGpf4wS_I5Y790bRgjQF30udGpu9ozi6bS18" />
+</head>
+
+  <body oncontextmenu="return false;" onselectstart="return false" ondragstart="return false;">
+    <div id="wrap">
+      <div id="header-wrap"></div>
+
+      <div id="container">
+        <section id="content" class="sub4_1 sub_reserve">
+          <!-- 원본은 히어로가 슬라이더가 아니라 고정 배경이다 -->
+          <div class="sub_wide_visual visual" data-reservation-hero>
+            <div class="visual_box">
+              <div class="visual_txt">
+                <div>
+                  <strong>Reservation</strong>
+                  <p data-property-caption="{name} 이용안내"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--// sub_visual -->
+
+          <div class="sub_cate_wrap">
+            <div class="inner">
+              <ul>
+                <li><a href="#!" target="_blank" data-booking-link>예약하기</a></li>
+                <li class="on"><a href="./reservation.html">이용안내</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="sub_cont inner">
+            <!-- 매퍼가 dt(제목) + dd(본문) 쌍을 만든다 -->
+            <dl class="info_box" data-reservation-blocks></dl>
+          </div>
+          <!--// sub_cont -->
+        </section>
+      </div>
+      <!--// container -->
+    </div>
+
+    <!-- 푸터는 #wrap(max-width:1920px) 밖에 둔다 — 위 테두리(border-top)가 화면 폭을 꽉 채우도록 -->
+    <div id="footer-wrap"></div>
+
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="//cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="js/image-helpers.js"></script>
+    <script src="js/preview-handler.js"></script>
+    <script src="js/data-mapper/core/base-mapper.js"></script>
+    <script src="js/data-mapper/pages/header-footer-mapper.js"></script>
+    <script src="js/data-mapper/pages/reservation-mapper.js"></script>
+    <script src="js/header-footer-loader.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/popup.js"></script>
+  </body>
+</html>
